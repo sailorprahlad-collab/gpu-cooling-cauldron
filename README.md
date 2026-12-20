@@ -1,5 +1,5 @@
 # GPU Cooling System — Concept...
-![GPU Cooling System 2.5D Concept (diagram.jpg)
+![GPU Cooling System 2.5D Concept](diagram.jpg)
 
 2.5D concept illustration...
 
