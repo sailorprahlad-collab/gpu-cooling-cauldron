@@ -1,7 +1,11 @@
 # GPU Cooling System — Concept...
+
+> **Hardware Concept (Not Software):** This repository contains documentation and a 2.5D concept illustration for an air-cooled GPU thermal architecture—no code, CAD files, or buildable specs are included.
+
 ![GPU Cooling System 2.5D Concept](diagram.jpg)
 
 2.5D concept illustration...
+
 
 ## Components Shown
 
